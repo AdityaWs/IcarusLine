@@ -8,5 +8,5 @@ export default defineConfig({
     tailwindcss(),
     react(),
   ],
-  base: '/icarus-line-ai/'
+  base: '/IcarusLine/'
 })
