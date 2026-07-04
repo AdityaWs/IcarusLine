@@ -1,16 +1,17 @@
-# React + Vite
+# Profil Perusahaan: ICARUS LINE
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### ICARUS LINE
+## About Us (Tentang Kami)
 
-Currently, two official plugins are available:
+![ICARUS LINE Container Shipping](https://cdn.pixabay.com/photo/2014/10/15/16/54/container-489933_1280.jpg)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**ICARUS LINE** adalah perusahaan logistik global terkemuka yang bergerak di bidang **container shipping** (pengiriman kontainer). Kami menjembatani perdagangan internasional melalui jaringan rute laut yang efisien, armada kapal modern, dan integrasi rantai pasok yang andal.
 
-## React Compiler
+Berkomitmen pada ketepatan waktu dan keamanan kargo, kami menyediakan solusi pengiriman kontainer domestik maupun internasional guna memastikan bisnis Anda terus bergerak maju tanpa batas.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+### Layanan & Solusi
+Untuk informasi mendalam mengenai layanan logistik, rute pengiriman, dan manajemen kargo kami, silakan kunjungi tautan di bawah ini:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+[Pelajari Lebih Lanjut →](#solutions)
